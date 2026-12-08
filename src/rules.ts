@@ -119,6 +119,7 @@ const rules: KarabinerRules[] = [
       g: app('Tower'),
       l: app('Mail'),
       n: app('Notion'),
+      p: app('Panopticon'),
       m: app('Messages'),
       s: app('Slack'),
       t: app('Linear'),
